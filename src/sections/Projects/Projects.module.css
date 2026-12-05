@@ -123,6 +123,19 @@
   color: var(--color-ink-muted);
   line-height: 1.65;
 }
+.focusLabel {
+  margin: 0.65rem 0 0.15rem;
+  font-size: var(--text-small);
+  font-weight: 600;
+}
+.focusList {
+  margin: 0;
+  padding-inline-start: 1.15em;
+  list-style: disc;
+  color: var(--color-ink-muted);
+  font-size: var(--text-small);
+  line-height: 1.5;
+}
 .illustration {
   width: 100%;
   height: 9rem;
